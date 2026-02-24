@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "title": "Reset password instructions",
+    "question": "How can I reset my password?",
+    "content": "You can reset your password by clicking 'Forgot Password' on the login page. Enter your registered email address and follow the instructions in the password reset email. If you do not receive the email within a few minutes, check your spam or junk folder.",
+    "tags": ["password", "account", "security", "forgot password"]
+  },
+  {
+    "id": 2,
+    "title": "Support hours",
+    "question": "What are your support hours?",
+    "content": "Our support hours are Monday to Friday, 9 AM to 6 PM IST. Responses outside these hours may be delayed until the next business day.",
+    "tags": ["support", "availability", "business hours"]
+  },
+  {
+    "id": 3,
+    "title": "Support contact email",
+    "question": "How can I contact support by email?",
+    "content": "You can contact support via support@example.com. Please include a clear subject line and detailed description of your issue so we can assist you faster.",
+    "tags": ["support", "email", "contact"]
+  },
+  {
+    "id": 4,
+    "title": "Creating a new support ticket",
+    "question": "How do I create a new support ticket?",
+    "content": "To create a new support ticket, sign in to the Support Portal, click on 'My Tickets', and then click 'New Ticket'. Provide a clear subject, describe your issue in detail, and attach any relevant screenshots or files before submitting.",
+    "tags": ["tickets", "support", "issues", "create ticket"]
+  },
+  {
+    "id": 5,
+    "title": "Checking ticket status",
+    "question": "How do I check the status of my ticket?",
+    "content": "To check the status of your ticket, sign in to the Support Portal, navigate to 'My Tickets', and locate your ticket in the list. The status column will show whether it is open, pending, or resolved.",
+    "tags": ["tickets", "status", "tracking"]
+  },
+  {
+    "id": 6,
+    "title": "Updating a ticket",
+    "question": "How can I add more information to an existing ticket?",
+    "content": "To add more information to an existing ticket, open the ticket from the 'My Tickets' page and use the 'Add Comment' box to provide additional details or attachments. This will notify the support team of your update.",
+    "tags": ["tickets", "update", "comments"]
+  },
+  {
+    "id": 7,
+    "title": "Closing a ticket",
+    "question": "How do I close a resolved ticket?",
+    "content": "If your issue has been resolved, you can close the ticket by opening it and clicking the 'Close Ticket' button. Closed tickets remain visible in your history for future reference.",
+    "tags": ["tickets", "close", "resolved"]
+  },
+  {
+    "id": 8,
+    "title": "Account registration",
+    "question": "How do I register for a new account?",
+    "content": "To register for a new account, go to the Support Portal login page and click 'Sign Up'. Fill in your name, email address, and a secure password, then verify your email using the link sent to your inbox.",
+    "tags": ["account", "registration", "sign up"]
+  },
+  {
+    "id": 9,
+    "title": "Updating profile information",
+    "question": "How can I update my profile information?",
+    "content": "To update your profile information, sign in to the Support Portal, click on your profile icon in the top-right corner, and select 'Profile Settings'. From there you can update your name, phone number, time zone, and notification preferences.",
+    "tags": ["profile", "settings", "account"]
+  },
+  {
+    "id": 10,
+    "title": "Changing account email",
+    "question": "Can I change the email address on my account?",
+    "content": "Yes, you can change the email address on your account from 'Profile Settings'. After entering the new email address, you will receive a verification email. The change will only be applied after you confirm the new email.",
+    "tags": ["account", "email", "profile"]
+  },
+  {
+    "id": 11,
+    "title": "Two-factor authentication",
+    "question": "Do you support two-factor authentication (2FA)?",
+    "content": "Yes, the Support Portal supports two-factor authentication. You can enable 2FA from 'Security Settings' under your profile by scanning the QR code with an authenticator app and entering the verification code.",
+    "tags": ["security", "2fa", "authentication"]
+  },
+  {
+    "id": 12,
+    "title": "Supported browsers",
+    "question": "Which browsers are supported?",
+    "content": "The Support Portal is officially supported on the latest versions of Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari. Older browser versions may not provide the best experience.",
+    "tags": ["browsers", "compatibility", "requirements"]
+  },
+  {
+    "id": 13,
+    "title": "File attachment limits",
+    "question": "What is the maximum file size for attachments?",
+    "content": "The maximum file size for attachments is 25 MB per file. If your file is larger, consider compressing it or splitting it into multiple files before attaching.",
+    "tags": ["attachments", "file size", "limits"]
+  },
+  {
+    "id": 14,
+    "title": "Supported attachment types",
+    "question": "Which file types can I attach to a ticket?",
+    "content": "You can attach common file types such as PDF, JPG, PNG, TXT, and ZIP files. Executable files like .exe are not allowed for security reasons.",
+    "tags": ["attachments", "file types", "security"]
+  },
+  {
+    "id": 15,
+    "title": "Notification emails",
+    "question": "When will I receive notification emails?",
+    "content": "You will receive notification emails when a new ticket is created, when a support agent replies to your ticket, and when the ticket status changes. You can adjust notification preferences in your profile settings.",
+    "tags": ["notifications", "email", "tickets"]
+  },
+  {
+    "id": 16,
+    "title": "Deleting your account",
+    "question": "How can I delete my account?",
+    "content": "To delete your account, contact support at support@example.com with the subject line 'Account Deletion Request'. For security, the request must be sent from the email address associated with your account.",
+    "tags": ["account", "deletion", "privacy"]
+  },
+  {
+    "id": 17,
+    "title": "Password requirements",
+    "question": "What are the password requirements?",
+    "content": "Passwords must be at least 8 characters long and include at least one uppercase letter, one lowercase letter, one number, and one special character.",
+    "tags": ["password", "security", "requirements"]
+  },
+  {
+    "id": 18,
+    "title": "Locked account",
+    "question": "What should I do if my account is locked?",
+    "content": "If your account is locked due to too many failed login attempts, it will automatically unlock after 30 minutes. If you need immediate access, contact support at support@example.com.",
+    "tags": ["account", "locked", "security"]
+  },
+  {
+    "id": 19,
+    "title": "Changing ticket priority",
+    "question": "Can I change the priority of my ticket?",
+    "content": "You can request a priority change by adding a comment to your ticket explaining why the issue is urgent. A support agent will review the request and update the priority if appropriate.",
+    "tags": ["tickets", "priority", "support"]
+  },
+  {
+    "id": 20,
+    "title": "Supported languages",
+    "question": "Which languages does support offer?",
+    "content": "Support is primarily offered in English. Depending on agent availability, assistance may also be available in Hindi.",
+    "tags": ["support", "languages", "availability"]
+  },
+  {
+    "id": 21,
+    "title": "Portal time zone",
+    "question": "Which time zone are timestamps shown in?",
+    "content": "By default, timestamps in the Support Portal are shown in your browser's local time zone. You can override this in your profile settings by choosing a specific time zone.",
+    "tags": ["time zone", "timestamps", "settings"]
+  },
+  {
+    "id": 22,
+    "title": "Exporting ticket history",
+    "question": "How can I export my ticket history?",
+    "content": "To export your ticket history, go to 'My Tickets' and click 'Export'. You can download your tickets as a CSV file for reporting or audit purposes.",
+    "tags": ["tickets", "export", "history"]
+  }
+]
+
